@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ <ThingDef ParentName="PlantBase" Name="AconitumBase" Abstract="True">
+    <graphicData>
+      <texPath>MoreNonLethalWeapon/Plants/Aconitum</texPath>
+      <graphicClass>Graphic_Random</graphicClass>
+    </graphicData>
+  <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Nutrition>0.2</Nutrition>
+    </statBases>
+  <ingestible />
+  <plant>
+    <immatureGraphicPath>MoreNonLethalWeapon/Plants/AconitumImmature</immatureGraphicPath>
+    <growDays>8</growDays>
+    <dieIfLeafless>false</dieIfLeafless>
+    <harvestWork>400</harvestWork>
+    <harvestTag>Standard</harvestTag>
+    <harvestedThingDef>MoreNonLethalWeapon_RawAconitum</harvestedThingDef>
+    <harvestYield>8</harvestYield>
+    <topWindExposure>0.1</topWindExposure>
+    <visualSizeRange>0.3~1.0</visualSizeRange>
+    <wildOrder>2</wildOrder>
+    <allowAutoCut>false</allowAutoCut>
+</plant>
+</ThingDef>
+
+ <ThingDef ParentName="AconitumBase" Name="PlantAconitumWild">
+    <defName>MoreNonLethalWeapon_PlantAconitumWild</defName>
+    <label>wild aconitum</label>
+    <description>A poisonous rock plant. The roots and flowers of the plant contain a highly toxic substance that, depending on the dosage, can be used to create both a nerve agent and a narcotic.</description>
+    <plant>
+      <wildClusterRadius>2</wildClusterRadius>
+      <wildClusterWeight>40</wildClusterWeight>
+      <wildBiomes>
+          <!-- These values match the vanilla weights of wild healroot -->
+          <TemperateForest>0.05</TemperateForest>
+          <TemperateSwamp>0.05</TemperateSwamp>
+          <BorealForest>0.16</BorealForest>
+          <Tundra>0.05</Tundra>
+          <ColdBog>0.05</ColdBog>
+        </wildBiomes>
+    </plant>
+
+
+  </ThingDef>
+
+ <ThingDef ParentName="AconitumBase" Name="PlantAconitum">
+    <defName>MoreNonLethalWeapon_PlantAconitum</defName>
+    <label>aconitum</label>
+    <description>A poisonous rock plant. The roots and flowers of the plant contain a highly toxic substance that, depending on the dosage, can be used to create both a nerve agent and a narcotic.</description>
+    <plant>
+      <growDays>5</growDays>
+      <sowWork>250</sowWork>
+      <drugForHarvestPurposes>True</drugForHarvestPurposes>
+      <sowMinSkill>7</sowMinSkill>
+      <sowTags>
+        <li>Ground</li>
+        <li>Hydroponic</li>
+      </sowTags>
+      <topWindExposure>0.1</topWindExposure>
+      <visualSizeRange>0.3~1.0</visualSizeRange>
+      <wildOrder>2</wildOrder>
+      <pollution>Any</pollution>
+      <fertilityMin>0.50</fertilityMin>
+      <fertilitySensitivity>0.4</fertilitySensitivity>
+
+    </plant>
+  </ThingDef>
+</Defs>

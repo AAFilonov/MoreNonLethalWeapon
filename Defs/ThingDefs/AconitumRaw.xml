@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ <ThingDef ParentName="RoughPlantBase">
+    <defName>MoreNonLethalWeapon_RawAconitum</defName>
+    <label>aconitum leaves</label>
+    <description>Raw cut leaves of a aconitum plant. Can be used as toxin or refined into  stimulant drug.</description>
+    <possessionCount>10</possessionCount>
+    <graphicData>
+      <texPath>MoreNonLethalWeapon/aconitum_raw</texPath>
+    </graphicData>
+    <statBases>
+      <MarketValue>1.9</MarketValue>
+      <Flammability>1.3</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>30</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+    <thingCategories>
+      <li>PlantMatter</li>
+    </thingCategories>
+    <ingestible>
+      <preferability>DesperateOnly</preferability>
+      <canAutoSelectAsFoodForCaravan>false</canAutoSelectAsFoodForCaravan>
+    </ingestible>
+  </ThingDef>
+</Defs>
