@@ -2,8 +2,8 @@
 <Defs>
  <ThingDef ParentName="RoughPlantBase">
     <defName>MoreNonLethalWeapon_RawAconitum</defName>
-    <label>aconitum leaves</label>
-    <description>Raw cut leaves of a aconitum plant. Can be used as toxin or refined into  stimulant drug.</description>
+    <label>aconitum petals</label>
+    <description>Raw cut petals of a aconitum plant. Can be refined into stimulant drug.</description>
     <possessionCount>10</possessionCount>
     <graphicData>
       <texPath>MoreNonLethalWeapon/aconitum_raw</texPath>

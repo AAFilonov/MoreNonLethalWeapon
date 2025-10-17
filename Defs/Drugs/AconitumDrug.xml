@@ -3,10 +3,11 @@
   <ThingDef ParentName="MakeableDrugBase">
     <defName>MoreNonLethalWeapon_AconitumDrug</defName>
     <label>aconitum powder</label>
-
-    <description>A vivid purple powder derived from aconite. At low, recreational doses it produces mild sensory distortion and visual hallucinations with lightheadedness and tingling; serious cardiac or respiratory complications are uncommon. However, large or repeated doses can trigger dangerous arrhythmias, respiratory failure, seizures, paralysis, and death.</description>
+    <description>A vivid yellow powder derived from aconite. At low, recreational doses it produces mild sensory distortion and visual hallucinations with lightheadedness and tingling; serious cardiac or respiratory complications are uncommon. However, large or repeated doses can trigger dangerous arrhythmias, respiratory failure, seizures, paralysis, and death.</description>
     <descriptionHyperlinks>
       <HediffDef>AconitumPownderHigh</HediffDef>
+      <HediffDef>AconitumAddiction</HediffDef>
+      <HediffDef>ChemicalDamageSevere</HediffDef> 
     </descriptionHyperlinks>
     <graphicData>
       <texPath>MoreNonLethalWeapon/Drug/AconitumDrug</texPath>
@@ -35,8 +36,8 @@
         </northDefault>
       </ingestHoldOffsetStanding>
       <ingestHoldUsesTable>false</ingestHoldUsesTable>
-      <ingestCommandString>Drink {0}</ingestCommandString>
-      <ingestReportString>Drinking {0}.</ingestReportString>
+      <ingestCommandString>Sniff {0}</ingestCommandString>
+      <ingestReportString>Sniffing {0}.</ingestReportString>
       <outcomeDoers>
        <li Class="IngestionOutcomeDoer_GiveHediff">
           <hediffDef>AconitumPownderHigh</hediffDef>
@@ -68,12 +69,12 @@
       <skillRequirements>
         <Crafting>4</Crafting>
       </skillRequirements>
-      <requiredGiverWorkType>Cooking</requiredGiverWorkType>
-      <displayPriority>7000</displayPriority>
+      <requiredGiverWorkType>Crafting</requiredGiverWorkType>
+      <displayPriority>7001</displayPriority>
       <soundWorking>Recipe_Drug</soundWorking>
     </recipeMaker>
     <costList>
-      <MoreNonLethalWeapon_RawAconitum>1</MoreNonLethalWeapon_RawAconitum>
+      <MoreNonLethalWeapon_RawAconitum>5</MoreNonLethalWeapon_RawAconitum>
     </costList>
     <comps>
       <li Class="CompProperties_Drug">

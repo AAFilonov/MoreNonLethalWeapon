@@ -1,5 +1,82 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<Defs>
+<Defs> 
+<ThingDef ParentName="BaseWeaponNeolithic">
+    <defName>MoreNonLethalWeapon_TranquilizerBlowpipe</defName>
+    <label>tranquilizer blowpipe</label>
+    <description>A wooden blowpipe crafted for silent ranged attacks. Smoothly polished inside and reinforced with natural resin, it propels small darts tipped with aconite-based poison.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>MoreNonLethalWeapon/Weapons/TranquilizerBlowpipe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Bow_Small</soundInteract>
+    <costList>
+      <WoodLog>30</WoodLog>
+      <MoreNonLethalWeapon_AconitumDrug>5</MoreNonLethalWeapon_AconitumDrug>
+    </costList>
+    <statBases>
+      <WorkToMake>2400</WorkToMake>
+      <Mass>0.8</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>2.65</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags>
+      <li>NeolithicRangedBasic</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>Ranged</li>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <recipeMaker>
+      <researchPrerequisite>AconitumProcessing</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>2</Crafting>
+      </skillRequirements>
+      <displayPriority>6999</displayPriority>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Arrow_Short</defaultProjectile>
+        <warmupTime>1.35</warmupTime>
+        <range>10</range>
+        <soundCast>Bow_Small</soundCast>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>limb</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <rotateInShelves>false</rotateInShelves>
+  </ThingDef>
+  <ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>Arrow_Short</defName>
+    <label>shortbow arrow</label>
+    <graphicData>
+      <texPath>Things/Projectile/Arrow_Small</texPath>       
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Arrow</damageDef>
+      <damageAmountBase>3</damageAmountBase>
+      <speed>44</speed>
+    </projectile>
+  </ThingDef>
+  
     <ThingDef ParentName="ApparelNoQualityBase">
       <defName>MoreNonLethalWeapon_TranquilizerJavelins</defName>
       <label>tranquilizer javelin</label>
@@ -30,7 +107,7 @@
         <skillRequirements>
           <Crafting>5</Crafting>
         </skillRequirements>
-        <displayPriority>80</displayPriority>
+        <displayPriority>7000</displayPriority>
         <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
         <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
         <workSkill>Crafting</workSkill>
@@ -40,7 +117,7 @@
       <costList>
          <Steel>10</Steel>
         <WoodLog>30</WoodLog>
-        <MoreNonLethalWeapon_AconitumDrug>10</MoreNonLethalWeapon_AconitumDrug>
+        <MoreNonLethalWeapon_AconitumDrug>5</MoreNonLethalWeapon_AconitumDrug>
       </costList>
       <tickerType>Normal</tickerType>
       <thingCategories>
