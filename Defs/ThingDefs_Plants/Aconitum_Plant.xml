@@ -29,7 +29,7 @@
  <ThingDef ParentName="AconitumBase" Name="PlantAconitumWild">
     <defName>MoreNonLethalWeapon_PlantAconitumWild</defName>
     <label>wild aconitum</label>
-    <description>Aconite is a poisonous, rock-dwelling plant whose roots and flowers contain potent alkaloids. These compounds are highly toxic and, depending on dosage, can act as either a powerful tranquilizer or a narcotic. It produces helmet-shaped flowers in shades of purple, yellow, or white and grows from tuberous roots. The plant’s roots, seeds and flowers contain potent diterpenoid alkaloids — most notably aconitine — which are highly toxic even in small amounts.</description>
+    <description>Aconitum is a poisonous, rock-dwelling plant whose roots and flowers contain potent alkaloids. These compounds are highly toxic and, depending on dosage, can act as either a powerful tranquilizer or a narcotic. It produces helmet-shaped flowers in shades of purple and grows from tuberous roots.</description>
     <plant>
       <wildClusterRadius>2</wildClusterRadius>
       <wildClusterWeight>40</wildClusterWeight>
@@ -49,7 +49,7 @@
  <ThingDef ParentName="AconitumBase" Name="PlantAconitum">
     <defName>MoreNonLethalWeapon_PlantAconitum</defName>
     <label>aconitum</label>
-    <description>A poisonous rock plant. The roots and flowers of the plant contain a highly toxic substance that, depending on the dosage, can be used to create both a nerve agent and a drug.</description>
+    <description>Aconitum is a poisonous, rock-dwelling plant whose roots and flowers contain potent alkaloids. These compounds are highly toxic and, depending on dosage, can act as either a powerful tranquilizer or a narcotic. It produces helmet-shaped flowers in shades of purple and grows from tuberous roots.</description>
     <plant>
       <growDays>5</growDays>
       <sowWork>250</sowWork>

@@ -3,8 +3,8 @@
   <ThingDef ParentName="MakeableDrugBase">
     <defName>MoreNonLethalWeapon_AconitumDrug</defName>
     <label>aconitum powder</label>
-    <!--TODO сделать описание наркотика -->
-    <description>%Aconitum drug description%</description>
+
+    <description>A vivid purple powder derived from aconite. At low, recreational doses it produces mild sensory distortion and visual hallucinations with lightheadedness and tingling; serious cardiac or respiratory complications are uncommon. However, large or repeated doses can trigger dangerous arrhythmias, respiratory failure, seizures, paralysis, and death.</description>
     <descriptionHyperlinks>
       <HediffDef>AconitumPownderHigh</HediffDef>
     </descriptionHyperlinks>
@@ -58,15 +58,15 @@
       </outcomeDoers>
     </ingestible>
     <recipeMaker>
-       <!--<researchPrerequisite>PsychoidBrewing</researchPrerequisite>-->
+      <researchPrerequisite>AconitumProcessing</researchPrerequisite>
       <recipeUsers>
         <li>CraftingSpot</li>
-        <li>DrugCabinet</li>
+        <li>DrugLab</li>
       </recipeUsers>
       <workSpeedStat>DrugCookingSpeed</workSpeedStat>
-      <workSkill>Cooking</workSkill>
+      <workSkill>Crafting</workSkill>
       <skillRequirements>
-        <Cooking>5</Cooking>
+        <Crafting>4</Crafting>
       </skillRequirements>
       <requiredGiverWorkType>Cooking</requiredGiverWorkType>
       <displayPriority>7000</displayPriority>
@@ -108,7 +108,6 @@
     <geneOverdoseChanceFactorImmune>0</geneOverdoseChanceFactorImmune>
   </ChemicalDef>
   
-<!--TODO сделать описание наркотика -->
   <HediffDef>
     <defName>AconitumPownderHigh</defName>
     <label>high on Aconitum </label>

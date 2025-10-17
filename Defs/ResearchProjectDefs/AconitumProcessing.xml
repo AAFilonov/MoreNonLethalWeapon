@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>AconitumProcessing</defName>
+    <label>aconitum processing</label>
+    <description>Prepare psychoid flowers into a mildly addictive pownder at the crafting spot.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>TribalStart</li>
+    </tags>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->aconitum</li>
+
+        <li>subject_gerund->processing aconitum</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+</Defs>

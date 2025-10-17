@@ -23,6 +23,7 @@
         <MaxHitPoints>60</MaxHitPoints>
       </statBases>
       <recipeMaker>
+        <researchPrerequisite>AconitumProcessing</researchPrerequisite>
         <recipeUsers>
           <li>CraftingSpot</li>
         </recipeUsers>
@@ -58,7 +59,7 @@
         <layers>
           <li>Belt</li>
         </layers>
-        <wornGraphicPath>MoreNonLethalWeapon/Weapons/TranquilizerJavelin</wornGraphicPath>
+        <wornGraphicPath>MoreNonLethalWeapon/Weapons/TranquilizerJavelin_Worn</wornGraphicPath>
         <wornGraphicData>
           <renderUtilityAsPack>true</renderUtilityAsPack>
           <north>
