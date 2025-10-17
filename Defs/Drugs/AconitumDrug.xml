@@ -2,11 +2,11 @@
 <Defs>
   <ThingDef ParentName="MakeableDrugBase">
     <defName>MoreNonLethalWeapon_AconitumDrug</defName>
-    <label>aconitum tea</label>
+    <label>aconitum powder</label>
     <!--TODO сделать описание наркотика -->
     <description>%Aconitum drug description%</description>
     <descriptionHyperlinks>
-      <HediffDef>AconitumTeaHigh</HediffDef>
+      <HediffDef>AconitumPownderHigh</HediffDef>
     </descriptionHyperlinks>
     <graphicData>
       <texPath>MoreNonLethalWeapon/Drug/AconitumDrug</texPath>
@@ -39,7 +39,7 @@
       <ingestReportString>Drinking {0}.</ingestReportString>
       <outcomeDoers>
        <li Class="IngestionOutcomeDoer_GiveHediff">
-          <hediffDef>AconitumTeaHigh</hediffDef>
+          <hediffDef>AconitumPownderHigh</hediffDef>
           <severity>0.75</severity>
           <toleranceChemical>Aconitum</toleranceChemical>
         </li>
@@ -58,23 +58,22 @@
       </outcomeDoers>
     </ingestible>
     <recipeMaker>
-        <!--TODO собственная технология -->
-      <researchPrerequisite>PsychoidBrewing</researchPrerequisite>
+       <!--<researchPrerequisite>PsychoidBrewing</researchPrerequisite>-->
       <recipeUsers>
-        <li>Campfire</li>
-        <li>ElectricStove</li>
-        <li>FueledStove</li>
+        <li>CraftingSpot</li>
+        <li>DrugCabinet</li>
       </recipeUsers>
       <workSpeedStat>DrugCookingSpeed</workSpeedStat>
       <workSkill>Cooking</workSkill>
       <skillRequirements>
-        <Cooking>2</Cooking>
+        <Cooking>5</Cooking>
       </skillRequirements>
       <requiredGiverWorkType>Cooking</requiredGiverWorkType>
-      <displayPriority>1460</displayPriority>
+      <displayPriority>7000</displayPriority>
+      <soundWorking>Recipe_Drug</soundWorking>
     </recipeMaker>
     <costList>
-      <MoreNonLethalWeapon_RawAconitum>4</MoreNonLethalWeapon_RawAconitum>
+      <MoreNonLethalWeapon_RawAconitum>1</MoreNonLethalWeapon_RawAconitum>
     </costList>
     <comps>
       <li Class="CompProperties_Drug">
@@ -109,12 +108,12 @@
     <geneOverdoseChanceFactorImmune>0</geneOverdoseChanceFactorImmune>
   </ChemicalDef>
   
-
+<!--TODO сделать описание наркотика -->
   <HediffDef>
-    <defName>AconitumTeaHigh</defName>
-    <label>high on Aconitum tea</label>
-    <labelNoun>a Aconitum tea high</labelNoun>
-    <description>Active Aconitum tea in the bloodstream. Generates a mild euphoric effect.</description>
+    <defName>AconitumPownderHigh</defName>
+    <label>high on Aconitum </label>
+    <labelNoun>a Aconitum high</labelNoun>
+    <description>Active Aconitum in the bloodstream. Generates a mild euphoric effect.</description>
     <hediffClass>Hediff_High</hediffClass>
     <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
     <scenarioCanAdd>true</scenarioCanAdd>
@@ -137,15 +136,15 @@
   </HediffDef>
   
   <ThoughtDef>
-    <defName>AconitumTeaHigh</defName>
+    <defName>AconitumPownderHigh</defName>
     <workerClass>ThoughtWorker_Hediff</workerClass>
-    <hediff>AconitumTeaHigh</hediff>
+    <hediff>AconitumPownderHigh</hediff>
     <validWhileDespawned>true</validWhileDespawned>
     <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
     <stages>
       <li>
-        <label>Aconitum tea</label>
-        <description>Drinking that tea made me feel great. I love having this energy!</description>
+        <label>Aconitum pownder</label>
+        <description>I blew sweetly, and I feel good.</description>
         <baseMoodEffect>12</baseMoodEffect>
       </li>
     </stages>
@@ -162,7 +161,7 @@
   <HediffDef ParentName="DrugToleranceBase">
     <defName>AconitumTolerance</defName>
     <label>aconitum tolerance</label>
-    <description>A built-up tolerance to aconitum. The more severe this tolerance is, the more aconitum-based drugs like yayo or flake it takes to get the same effect.</description>
+    <description>A built-up tolerance to aconitum. The more severe this tolerance is, the more drugs to get the same effect.</description>
     <comps>
       <li Class="HediffCompProperties_SeverityPerDay">
         <severityPerDay>-0.015</severityPerDay>
